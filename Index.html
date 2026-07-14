@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#4e54c8);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00ffd5;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00ffd5;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+animation:fade 2s;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero span{
+color:#00ffd5;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#00ffd5;
+color:#000;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00ffd5;
+}
+
+section{
+padding:80px 10%;
+animation:fadeUp 1.5s;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+color:#00ffd5;
+}
+
+.about,.contact{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:20px;
+line-height:1.8;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+padding:30px;
+background:rgba(255,255,255,.08);
+border-radius:15px;
+text-align:center;
+transition:.4s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+background:#00ffd5;
+color:#000;
+}
+
+footer{
+padding:20px;
+text-align:center;
+background:rgba(255,255,255,.08);
+}
+
+@keyframes fade{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:40px;
+}
+header{
+padding:20px;
+flex-direction:column;
+}
+nav{
+margin-top:15px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Hello, I'm <span>Manoj</span></h1>
+<p>Web Developer | Designer | Programmer</p>
+<a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="about">
+<p>
+I'm a passionate web developer who enjoys creating modern, responsive,
+and interactive websites using HTML, CSS, and JavaScript.
+I love learning new technologies and building creative projects.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Design</div>
+<div class="skill">UI/UX</div>
+<div class="skill">Git & GitHub</div>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="contact">
+<p>Email: manojthangaraj27@gmail.com</p>
+<p>Phone: +91 6374907071</p>
+<p>Location: India</p>
+
+<a href="#" class="btn">Download Resume</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Manoj | All Rights Reserved
+</footer>
+
+</body>
+</html>
